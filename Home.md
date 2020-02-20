@@ -27,15 +27,17 @@ index-servers =
   pypitest
 
 [pypi]
-repository: https://pypi.org/pypi
+repository: https://pypi.org/legacy/
 username: YOUR_USERNAME_HERE
 password: YOUR_PASSWORD_HERE
 
 [pypitest]
-repository: https://test.pypi.org/pypi
-username: YOUR_USERNAME_HERE
-password: YOUR_PASSWORD_HERE
-then using twine (pipenv install twine)
+repository: https://test.pypi.org/legacy/
+username: YOUR_USERNAME_HERE or use __token__
+password: YOUR_PASSWORD_HERE or generate token api on pypi
+
+# then using twine (pipenv install twine)
+
 ```
 
 Test upload on pypi test server as you can't remove incorrect packages/version numbers once uploaded
