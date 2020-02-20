@@ -42,10 +42,7 @@ password: YOUR_PASSWORD_HERE or generate token api on pypi
 
 Test upload on pypi test server as you can't remove incorrect packages/version numbers once uploaded
 ```bash
-python setup.py register -r pypitest   # register package with pypi 
-python setup.py sdist upload -r pypitest
-
-# or using twine:
+# using twine (pip install twine):
 twine upload dist/* -r pypitest
 # upload to production:
 twine upload dist/* -r pypi
