@@ -27,12 +27,12 @@ index-servers =
   pypitest
 
 [pypi]
-repository: https://pypi.python.org/pypi
+repository: https://pypi.org/pypi
 username: YOUR_USERNAME_HERE
 password: YOUR_PASSWORD_HERE
 
 [pypitest]
-repository: https://testpypi.python.org/pypi
+repository: https://test.pypi.org/pypi
 username: YOUR_USERNAME_HERE
 password: YOUR_PASSWORD_HERE
 then using twine (pipenv install twine)
