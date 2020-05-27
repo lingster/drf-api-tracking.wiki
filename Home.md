@@ -27,7 +27,7 @@ index-servers =
   pypitest
 
 [pypi]
-repository: https://pypi.org/legacy/
+repository: https://upload.pypi.org/legacy/
 username: YOUR_USERNAME_HERE
 password: YOUR_PASSWORD_HERE
 
